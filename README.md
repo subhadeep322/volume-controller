@@ -1,5 +1,4 @@
-
-readme_content = """# 📺 Hand Gesture TV Remote (Volume Control)
+# 📺 Hand Gesture TV Remote (Volume Control)
 
 Control your TV's volume using just your webcam and hand gestures! This project uses computer vision (OpenCV & MediaPipe) on your PC to detect specific hand gestures and triggers your TV via an Android phone using **MacroDroid** and **Zaza Remote**.
 
@@ -63,4 +62,3 @@ Run the script:
 * Show a **Thumbs Up** to the camera to increase volume.
 * **Pinch** your thumb and index finger together to decrease volume.
 * Press the **`q`** key on your keyboard to quit the application.
-"""
